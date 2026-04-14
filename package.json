@@ -1,0 +1,25 @@
+{
+  "name": "fastify-demo-sqlite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/app.ts"
+  },
+  "keywords": [],
+  "author": "Guillermo Gaudeano",
+  "license": "ISC",
+  "dependencies": {
+    "fastify": "^5.8.5",
+    "fastify-plugin": "^5.1.0",
+    "fastify-sqlite-typed": "^5.0.2",
+    "pino-pretty": "^13.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/sqlite3": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
